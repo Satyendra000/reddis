@@ -1,0 +1,9 @@
+# Compiled binaries
+*.o
+*.out
+*.exe
+redis
+
+# Database persistence files
+*.aof
+database.aof
